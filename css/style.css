@@ -1,0 +1,1289 @@
+:root{
+
+    --primary:#EC7309;
+    --dark:#260801;
+    --light:#F2DBCE;
+    --white:#fff;
+    --black:#000;
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow-x:hidden;
+    font-family:'Cairo',sans-serif;
+}
+
+/* =====================
+HEADER
+===================== */
+
+header{
+
+    position:absolute;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:80px;
+
+    background:white;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 60px;
+    z-index:1000;
+}
+
+.logo{
+
+    width:70px;
+    height:70px;
+
+    border:2px solid var(--primary);
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:var(--primary);
+    font-weight:700;
+}
+.logo img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+}
+
+nav{
+
+    display:flex;
+    gap:12px;
+}
+
+nav a{
+
+    text-decoration:none;
+    color:#111;
+
+    font-weight:700;
+
+    padding:6px 10px;
+
+    transition:.3s;
+}
+
+nav a:hover,
+nav a.active{
+
+    background:var(--primary);
+    color:white;
+}
+
+.socials{
+
+    display:flex;
+    gap:12px;
+}
+
+.socials a{
+
+    width:30px;
+    height:30px;
+
+    background:var(--primary);
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.socials a:hover{
+
+    transform:translateY(-3px);
+}
+
+/* =====================
+HERO
+===================== */
+
+.hero{
+
+    height:100vh;
+    overflow:hidden;
+}
+
+.slider{
+
+    width:200%;
+    height:100%;
+
+    display:flex;
+
+    transition:1s ease;
+}
+
+.slide{
+
+    width:100vw;
+    height:100vh;
+
+    flex-shrink:0;
+
+    position:relative;
+
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+
+    padding-right:13%;
+}
+
+.slide:nth-child(1){
+    background: url("../img/banner1.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.slide:nth-child(2){
+    background: url("../img/banner2.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.content{
+    text-align:center;
+
+    transform: translate(80px, 50px);
+}
+
+.content h1{
+
+    font-family:'Abhaya Libre',serif;
+
+    color:var(--dark);
+
+    font-size:6rem;
+
+    line-height:.85;
+}
+
+.content p{
+
+    font-size:2rem;
+    font-weight:700;
+
+    color:var(--dark);
+
+    margin:15px 0 30px;
+}
+
+.hero-btn{
+
+    text-decoration:none;
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:10px 24px;
+
+    font-size:2rem;
+    font-weight:700;
+
+    border-radius:6px;
+
+    transition:.3s;
+}
+
+.hero-btn:hover{
+
+    transform:scale(1.05);
+}
+
+/* =====================
+RESPONSIVE
+===================== */
+
+@media(max-width:900px){
+
+    header{
+
+        padding:0 20px;
+    }
+
+    nav{
+
+        display:none;
+    }
+
+    .content h1{
+
+        font-size:4rem;
+    }
+
+    .content p{
+
+        font-size:1.2rem;
+    }
+
+    .hero-btn{
+
+        font-size:1.4rem;
+    }
+
+    .slide{
+
+        padding:0 30px;
+        justify-content:center;
+    }
+}
+
+/* ==========================
+HISTORIA
+========================== */
+
+.historia{
+
+    background:#260801;
+
+    min-height:100vh;
+
+    padding:100px 8%;
+
+    overflow:hidden;
+}
+
+.historia-title{
+
+    text-align:center;
+
+    margin-bottom:70px;
+}
+
+.historia-title h2{
+
+    font-family:'Cairo',sans-serif;
+
+    color:#F2DBCE;
+
+    font-size:7rem;
+
+    font-weight:900;
+
+    line-height:1;
+}
+
+.historia-title h3{
+
+    font-family:'Cairo',sans-serif;
+
+    color:#F2DBCE;
+
+    font-size:3.5rem;
+
+    font-weight:700;
+}
+
+.historia-container{
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    gap:80px;
+
+    flex-wrap:wrap;
+}
+
+.historia-img{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.historia-img img{
+
+    width:100%;
+    max-width:550px;
+
+    filter:
+    drop-shadow(0 15px 15px rgba(0,0,0,.6));
+}
+
+.historia-img span{
+
+    color:#F2DBCE;
+
+    margin-top:12px;
+
+    font-size:.75rem;
+}
+
+.historia-content{
+
+    max-width:500px;
+}
+
+.historia-content h4{
+
+    font-family:'Cairo',sans-serif;
+
+    color:#F2DBCE;
+
+    font-size:3rem;
+
+    font-weight:900;
+
+    line-height:1.1;
+
+    margin-bottom:20px;
+}
+
+.historia-content p{
+
+    color:#F2DBCE;
+
+    font-size:1.1rem;
+
+    line-height:1.5;
+
+    margin-bottom:35px;
+}
+
+.historia-btn{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:#F2DBCE;
+
+    color:#260801;
+
+    font-weight:800;
+
+    font-size:1.5rem;
+
+    padding:12px 24px;
+
+    transition:.4s;
+}
+
+.historia-btn:hover{
+
+    transform:translateY(-5px);
+
+    background:#EC7309;
+
+    color:white;
+}
+/* ==========================
+SCROLL REVEAL
+========================== */
+
+.reveal,
+.reveal-left,
+.reveal-right{
+
+    opacity:0;
+    transition:1s ease;
+}
+
+.reveal{
+
+    transform:translateY(80px);
+}
+
+.reveal-left{
+
+    transform:translateX(-120px);
+}
+
+.reveal-right{
+
+    transform:translateX(120px);
+}
+
+.reveal.active,
+.reveal-left.active,
+.reveal-right.active{
+
+    opacity:1;
+    transform:translate(0,0);
+}
+.historia-img img{
+
+    width:100%;
+    max-width:420px;
+
+    filter:drop-shadow(0 15px 15px rgba(0,0,0,.6));
+
+    transition:.5s ease;
+}
+
+.historia-img img:hover{
+
+    transform:scale(1.12);
+}
+/* ==========================
+VALORES
+========================== */
+
+.valores{
+
+    background:#F2DBCE;
+
+    padding:100px 8%;
+}
+
+.valores-title{
+
+    text-align:center;
+
+    margin-bottom:50px;
+}
+
+.valores-title h2{
+
+    font-family:'Abhaya Libre', serif;
+
+    color:#260801;
+
+    font-size:6rem;
+
+    line-height:1;
+}
+
+.valores-grid{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:60px;
+
+    margin-bottom:40px;
+}
+
+.valor-card{
+
+    text-align:center;
+}
+
+.valor-icon{
+
+    width:150px;
+    height:150px;
+
+    background:#EC7309;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    margin:auto;
+
+    transition:.4s ease;
+
+    cursor:pointer;
+}
+
+.valor-icon img{
+
+    width:70px;
+
+    transition:.4s ease;
+}
+
+.valor-card:hover .valor-icon{
+
+    background:white;
+
+    transform:scale(1.12);
+}
+
+.valor-card:hover .valor-icon img{
+
+    transform:scale(1.1);
+}
+
+.valor-card h3{
+
+    margin-top:15px;
+
+    font-family:'BM HANNA';
+
+    color:#000;
+
+    font-size:2.3rem;
+}
+
+.valores-text{
+
+    max-width:1000px;
+
+    margin:auto;
+
+    text-align:center;
+}
+
+.valores-text p{
+
+    font-family:'Cairo', sans-serif;
+
+    color:#3b2a23;
+
+    font-size:1.1rem;
+
+    line-height:1.4;
+}
+
+.reveal{
+    opacity:0;
+    transform:translateY(80px);
+    transition:1s ease;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* ==========================
+DE TUS MANOS A MIS SUEÑOS
+========================== */
+
+.suenos{
+
+    min-height:100vh;
+
+    background:url("../img/fondo1.png");
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+
+    padding:0 10%;
+
+    overflow:hidden;
+}
+
+.suenos-content{
+
+    max-width:550px;
+
+    text-align:center;
+}
+
+.suenos-content h2{
+
+    font-family:'Abhaya Libre', serif;
+
+    color:#260801;
+
+    font-size:5rem;
+
+    line-height:.85;
+}
+
+.suenos-content h3{
+
+    font-family:'Abhaya Libre', serif;
+
+    color:#260801;
+
+    font-size:4rem;
+
+    line-height:.85;
+
+    margin-bottom:25px;
+}
+
+.suenos-content p{
+
+    font-family:'Cairo', sans-serif;
+
+    color:#260801;
+
+    font-size:1.2rem;
+
+    line-height:1.4;
+}
+
+.video-section {
+    background: #260801;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.video-title {
+    font-family: 'BM HANNA_TTF';
+    color: #F2DBCE;
+    font-size: 4rem;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.video-subtitle {
+    font-family: 'Cairo';
+    color: #F2DBCE;
+    font-size: 1.8rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+.video-slider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.video-container {
+    width: 100%;
+    max-width: 900px;
+    position: relative;
+}
+
+.video-slide {
+    display: none;
+    width: 100%;
+}
+
+.video-slide.active {
+    display: block;
+}
+
+.video-slide iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border: none;
+    border-radius: 4px;
+    background: #eaeaea;
+}
+
+.nav-btn {
+    width: 55px;
+    height: 55px;
+    border: none;
+    border-radius: 50%;
+    background: #F2DBCE;
+    color: #260801;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+    flex-shrink: 0;
+}
+
+.nav-btn:hover {
+    transform: scale(1.08);
+}
+
+@media (max-width: 768px) {
+
+    .video-title {
+        font-size: 2.8rem;
+    }
+
+    .video-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .video-slider {
+        gap: 10px;
+    }
+
+    .nav-btn {
+        width: 45px;
+        height: 45px;
+        font-size: 1.5rem;
+    }
+}
+.actores {
+    background: #F2DBCE;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.actores-header h2 {
+    font-family: 'Abhaya Libre SemiBold';
+    font-size: clamp(3rem, 6vw, 5rem);
+    color: #260801;
+    margin-bottom: 10px;
+    line-height: 1;
+}
+
+.actores-header p {
+    font-family: 'Cairo';
+    font-size: clamp(1.4rem, 2vw, 2rem);
+    font-weight: 700;
+    color: #260801;
+    margin-bottom: 60px;
+}
+
+.actores-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px 40px;
+    justify-items: center;
+}
+
+.actor {
+    max-width: 220px;
+}
+
+.actor img {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    display: block;
+
+    transition:
+        transform 0.6s ease,
+        box-shadow 0.6s ease;
+}
+
+.actor:hover img {
+    transform: scale(1.08);
+    box-shadow: 0 15px 35px rgba(0,0,0,.25);
+}
+
+.actor h3 {
+    font-family: 'Cairo';
+    font-size: 2rem;
+    font-weight: 800;
+    color: #260801;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.actor span {
+    font-family: 'Cairo';
+    font-size: 1rem;
+    color: #260801;
+    display: block;
+}
+
+/* Segunda fila centrada */
+.actor:nth-child(4) {
+    grid-column: 1 / 2;
+}
+
+.actor:nth-child(5) {
+    grid-column: 3 / 4;
+}
+
+/* Animación Scroll */
+
+.fade-up {
+    opacity: 0;
+    transform: translateY(80px);
+    transition: all 0.8s ease;
+}
+
+.fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+
+    .actores-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .actor:nth-child(4),
+    .actor:nth-child(5) {
+        grid-column: auto;
+    }
+
+    .actor {
+        max-width: 260px;
+    }
+}
+
+.produccion {
+    background: #F2DBCE;
+    padding: 100px 20px;
+}
+
+.produccion-content {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.produccion h2 {
+    font-family: 'Cairo';
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 800;
+    color: #260801;
+    margin-bottom: 40px;
+    line-height: 1.1;
+}
+
+.area {
+    margin-bottom: 28px;
+}
+
+.area h3 {
+    font-family: 'Cairo';
+    font-size: clamp(1.8rem, 3vw, 3rem);
+    font-weight: 800;
+    color: #260801;
+    margin-bottom: 8px;
+}
+
+.area p {
+    font-family: 'Cairo';
+    font-size: 1rem;
+    color: #260801;
+    line-height: 1.3;
+    margin: 0;
+}
+
+/* Animación */
+
+.fade-up {
+    opacity: 0;
+    transform: translateY(80px);
+    transition:
+        opacity 0.9s ease,
+        transform 0.9s ease;
+}
+
+.fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.postales {
+    background: #260801;
+    padding: 120px 20px;
+    overflow: hidden;
+}
+
+.postales-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+}
+
+.postal {
+    width: 48%;
+    max-width: 550px;
+    transition: transform 0.4s ease;
+}
+
+.postal img {
+    width: 100%;
+    display: block;
+}
+
+/* Posiciones similares a la referencia */
+
+.postal-left {
+    transform: rotate(-6deg);
+    z-index: 2;
+}
+
+.postal-right {
+    transform: rotate(8deg);
+    margin-left: -60px;
+    z-index: 1;
+}
+
+/* Hover */
+
+.postal-left:hover {
+    transform: rotate(-6deg) scale(1.05);
+}
+
+.postal-right:hover {
+    transform: rotate(8deg) scale(1.05);
+}
+
+/* Animación Scroll */
+
+.fade-up {
+    opacity: 0;
+    transform: translateY(100px);
+    transition:
+        opacity 1s ease,
+        transform 1s ease;
+}
+
+.fade-up.visible {
+    opacity: 1;
+}
+
+/* Mantener la inclinación al aparecer */
+
+.postal-left.fade-up.visible {
+    transform: rotate(-6deg) translateY(0);
+}
+
+.postal-right.fade-up.visible {
+    transform: rotate(8deg) translateY(0);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .postales-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .postal {
+        width: 90%;
+    }
+
+    .postal-right {
+        margin-left: 0;
+    }
+
+    .postal-left.fade-up.visible,
+    .postal-right.fade-up.visible {
+        transform: rotate(0deg) translateY(0);
+    }
+
+    .postal-left,
+    .postal-right {
+        transform: rotate(0deg);
+    }
+}
+/* =========================
+   CONTACTO
+========================= */
+
+.contacto {
+    background: #F2DBCE;
+    padding: 120px 20px;
+}
+
+.contacto-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+
+.contacto-formulario {
+    flex: 1;
+    max-width: 420px;
+}
+
+.contacto-formulario h2 {
+    font-family: 'Abhaya Libre SemiBold';
+    font-size: clamp(3rem, 5vw, 5rem);
+    color: #260801;
+    margin-bottom: 20px;
+    line-height: 1;
+}
+
+.contacto-formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contacto-formulario input,
+.contacto-formulario textarea {
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 15px;
+
+    background: #fff;
+    color: #260801;
+
+    font-family: 'Cairo';
+    outline: none;
+}
+
+.contacto-formulario textarea {
+    height: 120px;
+    resize: none;
+}
+
+.contacto-formulario button {
+    align-self: flex-end;
+
+    background: #F28C00;
+    color: #000;
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 12px 35px;
+
+    font-family: 'Cairo';
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+.contacto-formulario button:hover {
+    transform: translateY(-2px);
+}
+
+/* =========================
+   REDES
+========================= */
+
+.contacto-redes {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.contacto-redes a {
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    background: #260801;
+    color: #fff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+    transition: .3s;
+}
+
+.contacto-redes a:hover {
+    transform: scale(1.1);
+}
+
+/* =========================
+   DIVISOR
+========================= */
+
+.contacto-divider {
+    width: 6px;
+    height: 520px;
+    background: #260801;
+}
+
+/* =========================
+   MAPA
+========================= */
+
+.contacto-mapa {
+    flex: 1;
+    max-width: 500px;
+}
+
+.mapa-container {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+
+.mapa-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.direccion {
+    margin-top: 15px;
+
+    text-align: center;
+
+    font-family: 'Cairo';
+    font-size: .95rem;
+    color: #260801;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .contacto-container {
+        flex-direction: column;
+    }
+
+    .contacto-divider {
+        width: 100%;
+        height: 4px;
+    }
+
+    .contacto-formulario,
+    .contacto-mapa {
+        max-width: 100%;
+    }
+}
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: #260801;
+    color: #F4DECD;
+    padding: 60px 20px 25px;
+    position: relative;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.footer-logo img {
+    width: 120px;
+    height: auto;
+    display: block;
+}
+
+/* =========================
+   CONTENIDO
+========================= */
+
+.footer-content {
+    flex: 1;
+}
+
+.footer-content h3 {
+    font-family: 'Cairo';
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #F4DECD;
+    margin-bottom: 12px;
+}
+
+.footer-frase {
+    font-family: 'Abhaya Libre SemiBold';
+    font-size: 1.2rem;
+    line-height: 1.5;
+    color: #F4DECD;
+    max-width: 700px;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   REDES
+========================= */
+
+.footer-redes {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-redes a {
+    color: #F4DECD;
+    font-size: 1.4rem;
+    transition: .3s ease;
+}
+
+.footer-redes a:hover {
+    transform: translateY(-3px);
+    opacity: .8;
+}
+
+/* =========================
+   COPYRIGHT
+========================= */
+
+.footer-copy {
+    position: absolute;
+    bottom: 15px;
+    right: 25px;
+
+    font-family: 'Cairo';
+    font-size: 0.8rem;
+    color: #F4DECD;
+    opacity: .75;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-logo img {
+        width: 90px;
+    }
+
+    .footer-content h3 {
+        font-size: 1.4rem;
+    }
+
+    .footer-frase {
+        font-size: 1rem;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .footer-redes {
+        justify-content: center;
+    }
+
+    .footer-copy {
+        position: static;
+        margin-top: 30px;
+        text-align: center;
+    }
+}
+

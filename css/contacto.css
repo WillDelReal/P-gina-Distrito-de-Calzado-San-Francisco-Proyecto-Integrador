@@ -1,0 +1,421 @@
+:root{
+
+    --primary:#EC7309;
+    --dark:#260801;
+    --light:#F2DBCE;
+    --white:#fff;
+    --black:#000;
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow-x:hidden;
+    font-family:'Cairo',sans-serif;
+}
+
+/* =====================
+HEADER
+===================== */
+
+header{
+
+    position:absolute;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:80px;
+
+    background:white;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 60px;
+    z-index:1000;
+}
+
+.logo{
+
+    width:70px;
+    height:70px;
+
+    border:2px solid var(--primary);
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:var(--primary);
+    font-weight:700;
+}
+.logo img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+}
+
+nav{
+
+    display:flex;
+    gap:12px;
+}
+
+nav a{
+
+    text-decoration:none;
+    color:#111;
+
+    font-weight:700;
+
+    padding:6px 10px;
+
+    transition:.3s;
+}
+
+nav a:hover,
+nav a.active{
+
+    background:var(--primary);
+    color:white;
+}
+
+.socials{
+
+    display:flex;
+    gap:12px;
+}
+
+.socials a{
+
+    width:30px;
+    height:30px;
+
+    background:var(--primary);
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.socials a:hover{
+
+    transform:translateY(-3px);
+}
+
+/* =========================
+   CONTACTO
+========================= */
+
+.contacto {
+    background: #F2DBCE;
+    padding: 120px 20px;
+}
+
+.contacto-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+
+.contacto-formulario {
+    flex: 1;
+    max-width: 420px;
+}
+
+.contacto-formulario h2 {
+    font-family: 'Abhaya Libre SemiBold';
+    font-size: clamp(3rem, 5vw, 5rem);
+    color: #260801;
+    margin-bottom: 20px;
+    line-height: 1;
+}
+
+.contacto-formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contacto-formulario input,
+.contacto-formulario textarea {
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 15px;
+
+    background: #fff;
+    color: #260801;
+
+    font-family: 'Cairo';
+    outline: none;
+}
+
+.contacto-formulario textarea {
+    height: 120px;
+    resize: none;
+}
+
+.contacto-formulario button {
+    align-self: flex-end;
+
+    background: #F28C00;
+    color: #000;
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 12px 35px;
+
+    font-family: 'Cairo';
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+.contacto-formulario button:hover {
+    transform: translateY(-2px);
+}
+
+/* =========================
+   REDES
+========================= */
+
+.contacto-redes {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.contacto-redes a {
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    background: #260801;
+    color: #fff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+    transition: .3s;
+}
+
+.contacto-redes a:hover {
+    transform: scale(1.1);
+}
+
+/* =========================
+   DIVISOR
+========================= */
+
+.contacto-divider {
+    width: 6px;
+    height: 520px;
+    background: #260801;
+}
+
+/* =========================
+   MAPA
+========================= */
+
+.contacto-mapa {
+    flex: 1;
+    max-width: 500px;
+}
+
+.mapa-container {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+
+.mapa-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.direccion {
+    margin-top: 15px;
+
+    text-align: center;
+
+    font-family: 'Cairo';
+    font-size: .95rem;
+    color: #260801;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .contacto-container {
+        flex-direction: column;
+    }
+
+    .contacto-divider {
+        width: 100%;
+        height: 4px;
+    }
+
+    .contacto-formulario,
+    .contacto-mapa {
+        max-width: 100%;
+    }
+}
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: #260801;
+    color: #F4DECD;
+    padding: 60px 20px 25px;
+    position: relative;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.footer-logo img {
+    width: 120px;
+    height: auto;
+    display: block;
+}
+
+/* =========================
+   CONTENIDO
+========================= */
+
+.footer-content {
+    flex: 1;
+}
+
+.footer-content h3 {
+    font-family: 'Cairo';
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #F4DECD;
+    margin-bottom: 12px;
+}
+
+.footer-frase {
+    font-family: 'Abhaya Libre SemiBold';
+    font-size: 1.2rem;
+    line-height: 1.5;
+    color: #F4DECD;
+    max-width: 700px;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   REDES
+========================= */
+
+.footer-redes {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-redes a {
+    color: #F4DECD;
+    font-size: 1.4rem;
+    transition: .3s ease;
+}
+
+.footer-redes a:hover {
+    transform: translateY(-3px);
+    opacity: .8;
+}
+
+/* =========================
+   COPYRIGHT
+========================= */
+
+.footer-copy {
+    position: absolute;
+    bottom: 15px;
+    right: 25px;
+
+    font-family: 'Cairo';
+    font-size: 0.8rem;
+    color: #F4DECD;
+    opacity: .75;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-logo img {
+        width: 90px;
+    }
+
+    .footer-content h3 {
+        font-size: 1.4rem;
+    }
+
+    .footer-frase {
+        font-size: 1rem;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .footer-redes {
+        justify-content: center;
+    }
+
+    .footer-copy {
+        position: static;
+        margin-top: 30px;
+        text-align: center;
+    }
+}
+
